@@ -1,0 +1,28 @@
+{
+  "name": "flower-daily",
+  "version": "1.0.0",
+  "description": "每日一花互动卡片工具。从12种花语库中随机摇花或按编号查询花语。",
+  "tools": [
+    {
+      "name": "shake_flower",
+      "description": "随机摇一支花，返回花名、emoji和祝福寄语。可指定编号查询固定花语。",
+      "parameters": {
+        "num": {
+          "type": "integer",
+          "description": "可选，花号(1-12)。不传则随机摇花。",
+          "required": false
+        }
+      }
+    },
+    {
+      "name": "list_flowers",
+      "description": "列出花语库中所有12种花的信息。",
+      "parameters": {}
+    },
+    {
+      "name": "flower_info",
+      "description": "获取每日一花插件信息。",
+      "parameters": {}
+    }
+  ]
+}
